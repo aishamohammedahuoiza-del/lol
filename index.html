@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Mom ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- LOCK SCREEN -->
+<section id="lock" class="screen active">
+    <h2>🔒 Secure Message</h2>
+    <p>Enter access code</p>
+    <input id="pass" type="password" placeholder="2506">
+    <button onclick="check()">Unlock</button>
+    <p id="error"></p>
+</section>
+
+<!-- NETFLIX INTRO -->
+<section id="intro" class="screen">
+    <div class="cinema">
+        <p id="type"></p>
+    </div>
+</section>
+
+<!-- PAGE SYSTEM -->
+<div id="app">
+
+<!-- STRICT -->
+<section class="page">
+    <h2>How strict is Mom?</h2>
+
+    <button onclick="strict(1)">Mild</button>
+    <button onclick="strict(2)">Strict</button>
+    <button onclick="strict(3)">Very Strict</button>
+    <button onclick="strict(4)">Government Level</button>
+
+    <p id="strictResult"></p>
+    <button onclick="next()">Continue</button>
+</section>
+
+<section class="page">
+    <h2>What is Mom Known For?</h2>
+
+    <p>Pick what feels most accurate 😭</p>
+
+    <button onclick="quiz('discipline')">Discipline Specialist</button>
+    <button onclick="quiz('prayer')">Prayer Reminder System</button>
+    <button onclick="quiz('detective')">Human Lie Detector</button>
+    <button onclick="quiz('clean')">Cleaning Enforcement Unit</button>
+    <button onclick="quiz('food')">“Have you eaten?” Department</button>
+    <button onclick="quiz('CHAIII')">“INYAAAAA</button>
+
+
+    <p id="quizResult"></p>
+
+    <button onclick="next()">Continue</button>
+</section>
+
+<!-- MEMORY -->
+<section class="page">
+    <h2>Memory Wall</h2>
+
+    <div class="grid">
+        <div class="card" onclick="mem(0)">Love</div>
+        <div class="card" onclick="mem(1)">Lessons</div>
+        <div class="card" onclick="mem(2)">Chaos</div>
+        <div class="card" onclick="mem(3)">Respect</div>
+    </div>
+
+    <p id="memText"></p>
+    <button onclick="next()">Continue</button>
+</section>
+
+<!-- HEART -->
+<section class="page">
+    <h2>Tap the Heart</h2>
+
+    <div id="heart" onclick="heart()">❤️</div>
+    <p id="heartText"></p>
+
+    <button onclick="next()">Continue</button>
+</section>
+
+<!-- REASONS -->
+<section class="page">
+    <h2>Why You're Amazing</h2>
+
+    <button onclick="reason()">Reveal Reason</button>
+    <p id="reasonText"></p>
+
+    <button onclick="next()">Continue</button>
+</section>
+
+<!-- ENVELOPE -->
+<section class="page">
+    <h2>Final Letter</h2>
+
+    <div id="envelope" onclick="openLetter()">💌 Tap to open</div>
+
+    <div id="letter" class="hidden">
+        <p>
+            I don’t always say things right.<br><br>
+
+            But I see everything you do.<br><br>
+
+            The sacrifices.<br>
+            The pressure.<br>
+            The strength you hide so we don’t worry.<br><br>
+
+            I used to think you were just strict.<br>
+            Now I understand you were building me.<br><br>
+
+            Even when I act like I don’t care… I do.
+        </p>
+    </div>
+
+    <button onclick="next()">Continue</button>
+</section>
+
+<!-- FINAL -->
+<section class="page">
+    <h2>Final Message</h2>
+
+    <p>
+I don’t always know how to say things the right way, so I’m using this instead.<br><br>
+
+Growing up, I used to think you were just strict… like it was your personality.<br>
+But now I understand it was responsibility, pressure, and love mixed together in a way I didn’t recognize at the time.<br><br>
+
+There were times I felt like we didn’t understand each other.<br>
+You would correct me, I would resist, and it would feel like distance between us.<br><br>
+
+But looking back now, I see something different.<br>
+You weren’t trying to be hard on me.<br>
+You were trying to make sure I don’t fall apart in a world that won’t give me second chances.<br><br>
+
+I notice the small things now…<br>
+The effort you put into things you never announce.<br>
+The way you keep going even when you’re tired.<br>
+The way you still think about everyone before yourself.<br><br>
+
+I may not always express it properly, but I appreciate you more than I can explain.<br><br>
+
+And even when we disagree, even when I don’t say it out loud…<br>
+I still respect you deeply, and I still learn from you every single day.<br><br>
+
+If I ever become someone strong in life, it will not be by accident.<br>
+It will be because I learned from you.<br><br>
+
+Thank you for everything you’ve done, seen, and carried that I will probably never fully understand.<br><br>
+
+Happy Birthday Mom ❤️
+</p>
+
+    <p class="credits">
+        Made with love by your child.
+    </p>
+</section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
